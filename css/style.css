@@ -1,0 +1,115 @@
+/* Theme Colors */
+:root {
+  --brand-dark: #1a2b49; /* Dark Blue */
+  --brand-gold: #d4af37; /* Gold */
+  --brand-dark-90: #14213a;
+  --bg-section: #f8f9fa; /* Light gray */
+  --text-muted: #6c757d;
+}
+
+/* Typography */
+body {
+  font-family: 'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #222;
+  line-height: 1.7;
+  background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  letter-spacing: 0.2px;
+}
+
+img { max-width: 100%; height: auto; }
+
+.section-bg { background-color: var(--bg-section); }
+
+/* Navbar */
+.navbar.bg-primary { background-color: rgba(26, 43, 73, 0.85) !important; backdrop-filter: saturate(120%) blur(6px); }
+.navbar .navbar-brand { letter-spacing: 0.5px; }
+.navbar .nav-link { color: #e9eef6; transition: color 0.25s ease, opacity 0.25s ease; }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--brand-gold); opacity: 1; }
+.navbar.scrolled { background-color: var(--brand-dark) !important; box-shadow: 0 0.75rem 1.5rem rgba(0,0,0,0.12); }
+.navbar .container a .gold-logo {
+  color: var(--brand-gold);
+}
+/* Hero */
+.hero {
+  min-height: 90vh;
+  position: relative;
+  background: url('../image/Hotel.jpg') center/cover no-repeat;
+}
+.hero::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(rgba(10, 18, 33, 0.55), rgba(10, 18, 33, 0.7));
+}
+.hero > .container { position: relative; z-index: 1; }
+.hero .display-4, .hero .lead, .hero .btn { animation: fadeUp 0.8s ease both; }
+.hero .lead { animation-delay: 0.15s; }
+.hero .btn { animation-delay: 0.3s; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px);} to { opacity: 1; transform: none; } }
+
+/* Buttons */
+.btn-accent {
+  --bs-btn-color: #1a2b49;
+  --bs-btn-bg: var(--brand-gold);
+  --bs-btn-border-color: var(--brand-gold);
+  --bs-btn-hover-color: #1a2b49;
+  --bs-btn-hover-bg: #e2c66a;
+  --bs-btn-hover-border-color: #e2c66a;
+  --bs-btn-focus-shadow-rgb: 212, 175, 55;
+  --bs-btn-active-bg: #bd9534;
+  --bs-btn-active-border-color: #bd9534;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-accent:hover { transform: translateY(-1px); box-shadow: 0 .5rem 1rem rgba(0,0,0,0.15); }
+
+.btn-primary { background-color: var(--brand-dark); border-color: var(--brand-dark); }
+.btn-primary:hover { background-color: var(--brand-gold); border-color: var(--brand-gold); color: var(--brand-dark); }
+
+/* Feature cards */
+.feature-card { border: 0; transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 1rem; background: #fff; }
+.feature-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 2rem rgba(0,0,0,0.12); }
+.feature-icon { font-size: 2rem; color: var(--brand-gold); }
+
+/* Room cards */
+.room-card { border: 0; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 1rem; background: #fff; }
+.room-card:hover { transform: scale(1.05); box-shadow: 0 1.25rem 2.5rem rgba(0,0,0,0.15); transition-duration: 0.9s; }
+.room-card .card-img-top { height: 220px; object-fit: cover; }
+.room-card .price { color: var(--brand-dark); }
+
+/* Ensure carousel images inside room cards match previous image sizing */
+.room-card .carousel-item img { height: 220px; object-fit: cover; }
+
+/* Carousel */
+.carousel-inner { border-radius: 1rem; }
+.carousel-caption { background: rgba(0,0,0,0.35); border-radius: 0.5rem; padding: 0.75rem 1rem; }
+
+/* Footer */
+.footer { background-color: var(--brand-dark); color: #e9eef6; padding: 30px 10px ; }
+.footer a { color: var(--brand-gold); }
+.footer a:hover { color: #f0d98a; }
+
+/* Forms */
+.form-control, .form-select { border-radius: 0.75rem; border-color: #dee2e6; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+.form-control:focus, .form-select:focus { box-shadow: 0 0 0 0.2rem rgba(212,175,55,0.25); border-color: var(--brand-gold); }
+.is-invalid { border-color: #dc3545 !important; }
+
+/* Reveal on scroll */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* Spacing utilities */
+.section { padding: 4rem 0; }
+.section-sm { padding: 2.5rem 0; }
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+  .hero { min-height: 75vh; }
+}
+@media (max-width: 767.98px) {
+  .hero { min-height: 60vh; }
+  .navbar .nav-link { padding: 0.5rem 0; }
+}

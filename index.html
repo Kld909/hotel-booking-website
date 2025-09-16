@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BlueGold Hotel | Welcome</title>
+    <!--bootstrap css-->
+    <link href="css/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.css" rel="stylesheet">
+    <link href="css/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!--render all element normaliy-->
+    <link rel="stylesheet" href="css/normalize.css"/>
+    <!--font Awesome Library-->
+    <link rel="stylesheet" href="css/all.min.css"/>
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="image/hotel-icon.png">
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Blue<span class="gold-logo">Gold</span></a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+            <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item d-lg-none mt-2">
+              <a class="btn btn-outline-light w-100 rounded-pill" href="login.html">Login</a>
+            </li>
+            <li class="nav-item d-lg-none mt-2">
+              <a class="btn btn-accent w-100 rounded-pill" href="signup.html">Sign Up</a>
+            </li>
+          </ul>
+          <div class="d-none d-lg-flex ms-lg-3 gap-2">
+            <a class="btn btn-outline-light rounded-pill" href="login.html">Login</a>
+            <a class="btn btn-accent rounded-pill" href="signup.html">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero d-flex align-items-center text-center text-white">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-3">Welcome to BlueGold Hotel</h1>
+        <p class="lead mb-4">Experience luxury, comfort, and world-class hospitality.</p>
+        <a href="booking.html" class="btn btn-accent btn-lg">Book Now</a>
+      </div>
+    </header>
+
+    <!-- Carousel -->
+    <section class="py-5 section-bg">
+      <div class="container">
+        <div id="hotelCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hotelCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#hotelCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#hotelCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner rounded-4 shadow">
+            <div class="carousel-item active">
+              <img src="image/hotel-lobby.jpg" class="d-block w-100" alt="Hotel Lobby" />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Elegant Lobby</h5>
+                <p>Warm welcomes and timeless design.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="image/hotel-pool.jpg" class="d-block w-100" alt="Pool" />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Infinity Pool</h5>
+                <p>Relax with a view.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="image/restaurant.jpg" class="d-block w-100" alt="Restaurant" />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Fine Dining</h5>
+                <p>Global flavors crafted by top chefs.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#hotelCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#hotelCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Hotel Highlights</h2>
+          <p class="text-muted">Amenities that make your stay memorable</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card feature-card h-100 text-center p-4 reveal">
+              <div class="feature-icon mb-3"><i class="bi bi-wifi"></i></div>
+              <h5>Free High-Speed Wi‑Fi</h5>
+              <p class="text-muted">Stay connected anywhere in the hotel.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card feature-card h-100 text-center p-4 reveal">
+              <div class="feature-icon mb-3"><i class="bi bi-water"></i></div>
+              <h5>Outdoor Swimming Pool</h5>
+              <p class="text-muted">Unwind with a refreshing swim.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card feature-card h-100 text-center p-4 reveal">
+              <div class="feature-icon mb-3"><i class="bi bi-egg-fried"></i></div>
+              <h5>Gourmet Restaurant</h5>
+              <p class="text-muted">Savor dishes from around the world.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-white py-4 mt-auto">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <div>© <span id="year"></span> BlueGold Hotel</div>
+        <div class="d-flex gap-3 fs-5">
+          <a class="text-white-50 hover-white" href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a class="text-white-50 hover-white" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="text-white-50 hover-white" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
